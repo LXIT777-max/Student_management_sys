@@ -10,7 +10,7 @@ DB_PATH = Path(__file__).resolve().with_name("student_records.db")
 
 
 class Student(TypedDict):
-    roll_no: int
+    roll_no: int 
     student_name: str
     email: str
     group_name: str
